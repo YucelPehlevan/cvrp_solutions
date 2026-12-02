@@ -1,3 +1,9 @@
+"""
+Memetic Genetic Algorithm (Giant Tour + Split DP + 2-opt) for CVRP.
+Reference: Prins, C. (2004). A simple and effective evolutionary algorithm for the vehicle routing problem. Computers & Operations Research, 31(12), 1985-2002.
+Implementation: Written from scratch by the team (Split DP decoding, Order Crossover, inversion mutation, and intra-route 2-opt local search).
+"""
+
 """Task 4: Genetic Algorithm (Giant Tour + Split DP) for the CVRP.
 
 Representation & Decoding (Prins, 2004):

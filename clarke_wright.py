@@ -1,3 +1,9 @@
+"""
+Clarke-Wright Parallel Savings Algorithm for CVRP.
+Reference: Clarke, G., & Wright, J. W. (1964). Scheduling of vehicles from a central depot to a number of delivery points. Operations Research, 12(4), 568-581.
+Implementation: Written from scratch by the team based on the classical parallel savings heuristic.
+"""
+
 """Task 3: Clarke-Wright savings algorithm (parallel version) for the CVRP.
 
 Idea:

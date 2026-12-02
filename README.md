@@ -114,3 +114,6 @@ details are given in Appendix B of the report.
 
 - Clarke & Wright (1964); Prins (2004); Glover & Laguna (1997); Toth & Vigo (2014).
 - CVRPLIB: https://galgos.inf.puc-rio.br/cvrplib/
+
+## Hardware
+OS: Windows 11 | CPU: 12th Gen Intel(R) Core(TM) i5-12450H | RAM: 16 GB
