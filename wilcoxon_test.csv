@@ -1,0 +1,6 @@
+instance,wilcoxon_p_value,significant_0_05
+A-n32-k5,0.5,False
+A-n45-k6,0.17969,False
+A-n60-k9,0.74023,False
+A-n80-k10,0.04688,True
+MediDrone-100,0.01953,True
