@@ -1,4 +1,8 @@
-"""Task 7: Full experimental protocol (10 seeds, equal time budgets, plots & Wilcoxon test)."""
+"""Task 7: Full experimental protocol (10 seeds, equal time budgets, plots & Wilcoxon test).
+
+Authorship: our own implementation, written by the team; no VRP/metaheuristic
+solver library is used. AI tools were used as described in Appendix B of the report.
+"""
 import argparse
 import csv
 import math
@@ -27,6 +31,8 @@ def wilcoxon_p_value(x, y) -> float:
             return 1.0
         return float(wilcoxon(x, y).pvalue)
     except ImportError:
+        print("WARNING: scipy is not installed; using the normal approximation for the "
+              "Wilcoxon test. Install the requirements for the exact p-values reported.")
         diffs = [a - b for a, b in zip(x, y) if abs(a - b) > 1e-9]
         n = len(diffs)
         if n == 0:
@@ -136,7 +142,7 @@ def run_all(quick: bool = True):
                 "feasible_runs": f"{ok_count}/{len(seeds)}",
             })
             print(f"{inst.name:13s} | {algo_name:11s} | Best={best_c:8.2f} | Mean={mean_c:8.2f} | "
-                  f"Std={std_c:6.2f} | Gap={gap_best if inst.bks else 0:5.2f}%")
+                  f"Std={std_c:6.2f} | Gap=" + (f"{gap_best:5.2f}%" if inst.bks else "  n/a (no BKS)"))
 
         p_val = wilcoxon_p_value(ga_costs, ts_costs)
         wilcoxon_rows.append({"instance": inst.name, "wilcoxon_p_value": round(p_val, 5),

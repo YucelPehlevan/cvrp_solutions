@@ -1,3 +1,9 @@
+"""Shared CVRP model: instance data, distance matrix, cost and the independent
+feasibility checker (verify_solution).
+
+Authorship: our own implementation, written by the team; no VRP/metaheuristic
+solver library is used. AI tools were used as described in Appendix B of the report.
+"""
 import math
 from dataclasses import dataclass
 from typing import List, Optional, Tuple

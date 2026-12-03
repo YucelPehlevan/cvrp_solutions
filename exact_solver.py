@@ -5,6 +5,9 @@
    each route a subset with load <= Q.                                    O(K * 3^n)
 
 Run:  python exact_solver.py  -> data/tiny/*.vrp and results/tiny_optima.csv
+
+Authorship: our own implementation, written by the team; no VRP/metaheuristic
+solver library is used. AI tools were used as described in Appendix B of the report.
 """
 import csv
 import math

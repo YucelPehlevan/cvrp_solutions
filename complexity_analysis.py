@@ -1,4 +1,8 @@
-"""Task 6: Empirical asymptotic complexity (log-log slope) & O(1) delta speedup."""
+"""Task 6: Empirical asymptotic complexity (log-log slope) & O(1) delta speedup.
+
+Authorship: our own implementation, written by the team; no VRP/metaheuristic
+solver library is used. AI tools were used as described in Appendix B of the report.
+"""
 import csv
 import math
 import time

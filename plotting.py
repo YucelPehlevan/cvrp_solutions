@@ -1,4 +1,8 @@
-"""Instance plot (Milestone 1) and route plots (Task 7)."""
+"""Instance plot (Milestone 1) and route plots (Task 7).
+
+Authorship: our own implementation, written by the team; no VRP/metaheuristic
+solver library is used. AI tools were used as described in Appendix B of the report.
+"""
 import matplotlib
 
 matplotlib.use("Agg")

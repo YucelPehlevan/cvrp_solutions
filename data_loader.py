@@ -1,3 +1,8 @@
+"""Instance parsing (CVRPLIB/TSPLIB format) and MediDrone instance generation (Task 2).
+
+Authorship: our own implementation, written by the team; no VRP/metaheuristic
+solver library is used. AI tools were used as described in Appendix B of the report.
+"""
 import math
 import random
 import re

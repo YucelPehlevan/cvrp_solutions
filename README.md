@@ -68,7 +68,9 @@ Outputs: `results/raw_runs.csv`, `results/summary_table.csv`, `results/tiny_benc
 `results/wilcoxon_test.csv`, `figures/convergence_A-n45-k6.png`, `figures/medidrone_best_routes.png`,
 `figures/sensitivity_study.png`
 
-For a quick sanity check (about 3 minutes) run `python run_experiments.py` without `--full`.
+The GA results in these experiments come from the memetic variant (`memetic=True`, GA + intra-route 2-opt). `python genetic_algo.py` (step 3) runs the standard GA and the memetic GA side by side.
+
+For a quick sanity check (about 10 minutes on our hardware) run `python run_experiments.py` without `--full`.
 
 **6. Tests**
 ```

@@ -1,9 +1,3 @@
-"""
-Tabu Search with O(1) Delta Evaluation and Adaptive Overload Penalty for CVRP.
-Reference: Glover, F., & Laguna, M. (1997). Tabu Search. Kluwer Academic Publishers; Toth, P., & Vigo, D. (2014). Vehicle Routing: Problems, Methods, and Applications.
-Implementation: Written from scratch by the team (relocate, swap, 2-opt, 2-opt* neighborhoods, O(1) delta evaluation, aspiration criterion, and adaptive penalty).
-"""
-
 """Task 5: Tabu Search for the CVRP.
 
 - Moves: relocate, swap, 2-opt, 2-opt*; every move cost is evaluated in O(1).
@@ -14,6 +8,11 @@ Implementation: Written from scratch by the team (relocate, swap, 2-opt, 2-opt* 
 
 Start solution: Clarke-Wright (Task 3). Input/output routes: lists of customers without the depot.
 Internally every route is [0, c1, ..., ck, 0] and there are exactly K routes ([0, 0] = empty).
+
+Reference: Glover, F. and Laguna, M. (1997). Tabu Search. Kluwer;
+  Toth, P. and Vigo, D. (eds.) (2014). Vehicle Routing, 2nd ed. SIAM.
+Authorship: our own implementation, written by the team; no VRP/metaheuristic
+solver library is used. AI tools were used as described in Appendix B of the report.
 """
 import math
 import random
